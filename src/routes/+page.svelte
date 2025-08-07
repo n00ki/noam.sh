@@ -17,7 +17,6 @@
     ArrowUp,
     SquareArrowOutUpRight
   } from '@lucide/svelte';
-  import XLogo from '$lib/assets/icons/XLogo.svelte';
   import BlueskyLogo from '$lib/assets/icons/BlueskyLogo.svelte';
 
   let { data } = $props();
@@ -110,14 +109,6 @@
             class="hover:text-muted-foreground transition-colors duration-300 ease-in-out"
           >
             <Github class="size-5" />
-          </a>
-          <a
-            rel="noreferrer"
-            href="https://x.com/n00kis"
-            target="_blank"
-            class="hover:text-muted-foreground transition-colors duration-300 ease-in-out"
-          >
-            <XLogo />
           </a>
           <a
             rel="noreferrer"
