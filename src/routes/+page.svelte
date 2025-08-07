@@ -7,6 +7,7 @@
   // Components
   import Marquee from '$components/Marquee.svelte';
   import Grid from '$components/project/Grid.svelte';
+  import ThemeSwitcher from '$lib/components/ThemeSwitcher.svelte';
 
   // Icons
   import {
@@ -61,7 +62,12 @@
       oninview_leave={handleHeroSectionLeave}
       class="grid h-screen w-full content-center justify-center"
     >
-      <h1 transition:fly={{ y: 15 }} class="text-3xl font-semibold">Noam Shemesh</h1>
+      <h1 transition:fly={{ y: 15 }} class="text-3xl font-semibold">
+        <div class="flex items-center gap-2">
+          <span>Noam Shemesh</span>
+          <ThemeSwitcher />
+        </div>
+      </h1>
       <h3 transition:fly={{ y: 15, delay: 100 }} class="text-foreground/80 py-1 text-lg font-thin">
         Life Enthusiast on an Entrepreneurial Journey
       </h3>

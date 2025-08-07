@@ -8,7 +8,6 @@
 
   // Components
   import SEO from '$components/SEO.svelte';
-  import ThemeSwitcher from '$components/ThemeSwitcher.svelte';
 
   // Styles
   import '../styles/app.css';
@@ -32,8 +31,4 @@
 
 <main class="container mx-auto min-h-screen selection:bg-cyan-300 selection:text-cyan-900">
   {@render children?.()}
-
-  <div class="fixed top-0 right-0 z-50">
-    <ThemeSwitcher />
-  </div>
 </main>
