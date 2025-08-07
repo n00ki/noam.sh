@@ -43,5 +43,8 @@
   "dependencies": {
     "@lucide/svelte": "^0.522.0",
     "mode-watcher": "^1.0.8"
-  }
+  },
+  "trustedDependencies": [
+    "@tailwindcss/oxide"
+  ]
 }
