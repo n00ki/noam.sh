@@ -23,7 +23,7 @@ export const projects: Project[] = [
     description:
       'Where Your Music Meets the World! 🎺 Hayde! is a non-profit platform offering a suite of powerful tools to help independent artists and labels create and manage stunning landing pages for their releases. Promote your music, engage with followers, and amplify your reach—all in one place. Completely free, forever.',
     icon: haydeFavicon,
-    role: 'Developer',
+    role: 'Founder & Developer',
     link: 'https://hayde.link',
     type: 'dev',
     tags: ['sveltekit', 'tailwindcss', 'vercel']
@@ -37,6 +37,16 @@ export const projects: Project[] = [
     link: 'https://sailkit.xyz',
     type: 'dev',
     tags: ['sveltekit', 'tailwindcss', 'open-source']
+  },
+  {
+    title: 'boker.app',
+    description:
+      "a digital notebook for morning pages, a stream-of-consciousness writing practice developed by Julia Cameron (author of The Artist's Way). currently built in hebrew for my local community",
+    icon: bokerFavicon,
+    role: 'Developer',
+    link: 'https://boker.app',
+    type: 'dev',
+    tags: ['sveltekit', 'typescript', 'tailwindcss', 'vercel', 'railway']
   },
   {
     title: 'SvelteKit Omakase',
@@ -57,16 +67,6 @@ export const projects: Project[] = [
     link: 'https://snippetry.com',
     type: 'dev',
     tags: ['sveltekit', 'tailwindcss', 'supabase', 'cloudinary', 'vercel']
-  },
-  {
-    title: 'boker.app',
-    description:
-      "a digital notebook for morning pages, a stream-of-consciousness writing practice developed by Julia Cameron (author of The Artist's Way). currently built in hebrew for my local community",
-    icon: bokerFavicon,
-    role: 'Developer',
-    link: 'https://boker.app',
-    type: 'dev',
-    tags: ['sveltekit', 'typescript', 'tailwindcss', 'vercel', 'railway']
   },
   {
     title: "DALIA'S Collective",

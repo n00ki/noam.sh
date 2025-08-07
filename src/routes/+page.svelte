@@ -15,7 +15,9 @@
     Linkedin,
     Instagram,
     ArrowUp,
-    SquareArrowOutUpRight
+    SquareArrowOutUpRight,
+    Slash,
+    Notebook
   } from '@lucide/svelte';
   import BlueskyLogo from '$lib/assets/icons/BlueskyLogo.svelte';
 
@@ -80,18 +82,6 @@
             >PROJECTS</span
           >
         </a>
-
-        <a href="https://noams.blog" target="_blank" class="group inline-flex items-center gap-2">
-          <div
-            class="bg-primary h-[2px] w-8 transition-all duration-300 ease-in-out group-hover:w-12"
-          ></div>
-          <span
-            class="text-base font-medium tracking-wide transition-all duration-300 ease-in-out group-hover:tracking-wider"
-          >
-            BLOG
-          </span>
-          <SquareArrowOutUpRight size="16" />
-        </a>
       </nav>
 
       <div transition:fade={{ delay: 150 }}>
@@ -104,19 +94,19 @@
           </a>
           <a
             rel="noreferrer"
-            href="https://github.com/n00ki"
-            target="_blank"
-            class="hover:text-muted-foreground transition-colors duration-300 ease-in-out"
-          >
-            <Github class="size-5" />
-          </a>
-          <a
-            rel="noreferrer"
             href="https://bsky.app/profile/noam.sh"
             target="_blank"
             class="hover:text-muted-foreground transition-colors duration-300 ease-in-out"
           >
             <BlueskyLogo />
+          </a>
+          <a
+            rel="noreferrer"
+            href="https://github.com/n00ki"
+            target="_blank"
+            class="hover:text-muted-foreground transition-colors duration-300 ease-in-out"
+          >
+            <Github class="size-5" />
           </a>
           <a
             rel="noreferrer"
@@ -133,6 +123,16 @@
             class="hover:text-muted-foreground transition-colors duration-300 ease-in-out"
           >
             <Instagram class="size-5" />
+          </a>
+          <div class="text-muted-foreground">
+            <Slash class="size-5" />
+          </div>
+          <a
+            href="https://noams.blog"
+            target="_blank"
+            class="hover:text-muted-foreground transition-colors duration-300 ease-in-out"
+          >
+            <Notebook class="size-5" />
           </a>
         </span>
       </div>
