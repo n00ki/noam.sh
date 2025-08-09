@@ -1,12 +1,20 @@
 <script lang="ts">
-  import { toggleMode, mode } from 'mode-watcher';
+  import { mode } from 'mode-watcher';
+  import { useTheme } from '$lib/hooks/use-theme';
+
+  const { cycleMode, setupKeyListener } = useTheme();
+
+  $effect(() => {
+    return setupKeyListener();
+  });
 </script>
 
 {#if mode.current}
   <button
     id="theme-switcher"
-    aria-label="toggle modes"
-    onclick={toggleMode}
+    aria-label="Toggle between light and dark themes"
+    title="Press 'T' to switch themes"
+    onclick={cycleMode}
     class="bg-primary text-primary-foreground flex items-center justify-center rounded-full p-2 transition-colors duration-300"
   >
     <svg
