@@ -116,7 +116,7 @@
           </a>
           <a
             rel="noreferrer"
-            href="https://www.linkedin.com/in/noam-shemesh-a57931186/"
+            href="https://www.linkedin.com/in/noam-shemesh"
             target="_blank"
             class="hover:text-muted-foreground transition-colors duration-300 ease-in-out"
           >
