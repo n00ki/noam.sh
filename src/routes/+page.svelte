@@ -16,9 +16,9 @@
     Linkedin,
     Instagram,
     ArrowUp,
-    SquareArrowOutUpRight,
     Slash,
-    Notebook
+    Notebook,
+    Twitter
   } from '@lucide/svelte';
   import BlueskyLogo from '$lib/assets/icons/BlueskyLogo.svelte';
 
@@ -105,6 +105,14 @@
             class="hover:text-muted-foreground transition-colors duration-300 ease-in-out"
           >
             <BlueskyLogo />
+          </a>
+          <a
+            rel="noreferrer"
+            href="https://x.com/n00kis"
+            target="_blank"
+            class="hover:text-muted-foreground transition-colors duration-300 ease-in-out"
+          >
+            <Twitter class="size-5" />
           </a>
           <a
             rel="noreferrer"
