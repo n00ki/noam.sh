@@ -51,7 +51,7 @@ export const projects: Project[] = [
   {
     title: 'SvelteKit Omakase',
     description:
-      'an open source template for kickstarting SvelteKit projects with pre-configured authentication and a few other goodies out of the box.',
+      'the ultimate mise en place for your next SvelteKit project! an opinionated starter kit carefully curated to get developers up and running building modern web applications with ease.',
     icon: skoFavicon,
     role: 'Creator & Maintainer',
     link: 'https://github.com/n00ki/sveltekit-omakase',
