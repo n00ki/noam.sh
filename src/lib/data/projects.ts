@@ -29,6 +29,16 @@ export const projects: Project[] = [
     tags: ['sveltekit', 'tailwindcss', 'vercel']
   },
   {
+    title: 'SvelteKit Omakase',
+    description:
+      'the ultimate mise en place for your next SvelteKit project! an opinionated starter kit carefully curated to get developers up and running building modern web applications with ease.',
+    icon: skoFavicon,
+    role: 'Creator & Maintainer',
+    link: 'https://github.com/n00ki/sveltekit-omakase',
+    type: 'dev',
+    tags: ['sveltekit', 'tailwindcss', 'typescript', 'vercel']
+  },
+  {
     title: 'SailKit',
     description:
       'an open-source toolkit for composing responsive email templates in SvelteKit applications. It provides a set of Svelte 5 primitives and utilities to help you create optimized and responsive production-ready emails.',
@@ -47,16 +57,6 @@ export const projects: Project[] = [
     link: 'https://boker.app',
     type: 'dev',
     tags: ['sveltekit', 'typescript', 'tailwindcss', 'vercel', 'railway']
-  },
-  {
-    title: 'SvelteKit Omakase',
-    description:
-      'the ultimate mise en place for your next SvelteKit project! an opinionated starter kit carefully curated to get developers up and running building modern web applications with ease.',
-    icon: skoFavicon,
-    role: 'Creator & Maintainer',
-    link: 'https://github.com/n00ki/sveltekit-omakase',
-    type: 'dev',
-    tags: ['sveltekit', 'tailwindcss', 'typescript', 'vercel']
   },
   {
     title: 'Snippetry',
