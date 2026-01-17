@@ -21,7 +21,7 @@
 
 <svelte:head>
   {#if !dev}
-    <script defer data-domain="noam.sh" src="https://plausible.io/js/script.js"></script>
+    <script defer src="https://assets.onedollarstats.com/stonks.js"></script>
   {/if}
 </svelte:head>
 
