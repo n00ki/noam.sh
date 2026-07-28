@@ -1,14 +1,12 @@
-declare namespace App {
-  interface Locals {
-    theme: string;
-  }
-
-  interface PageData {
-    metadata: {
-      title: string;
-      description: string;
-      image: string;
-      url: string;
-    };
+declare global {
+  namespace App {
+    interface PageData {
+      metadata?: {
+        title?: string;
+        description?: string;
+      };
+    }
   }
 }
+
+export {};

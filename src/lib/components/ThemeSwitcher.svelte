@@ -15,7 +15,7 @@
     aria-label="Toggle between light and dark themes"
     title="Press 'T' to switch themes"
     onclick={cycleMode}
-    class="bg-primary text-primary-foreground flex items-center justify-center rounded-full p-2 transition-colors duration-300"
+    class="flex items-center justify-center rounded-full bg-primary p-2 text-primary-foreground transition-colors duration-300"
   >
     <svg
       class="size-4 stroke-current"

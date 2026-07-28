@@ -1,5 +1,5 @@
-<script>
-  // Stores
+<script lang="ts">
+  import { resolve } from '$app/paths';
   import { page } from '$app/state';
 </script>
 
@@ -8,6 +8,11 @@
     {page.status}: {page.error?.message}
   </h1>
   <p>
-    <a href="/" class="text-slate-600 hover:text-slate-700">Go back home</a>
+    <a
+      href={resolve('/')}
+      class="text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+    >
+      Go back home
+    </a>
   </p>
 </div>

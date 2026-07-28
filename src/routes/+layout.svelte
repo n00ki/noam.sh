@@ -1,15 +1,8 @@
 <script lang="ts">
-  // Utils
-  import { ModeWatcher } from 'mode-watcher';
-
-  // Stores
   import { dev } from '$app/environment';
   import { page } from '$app/state';
-
-  // Components
+  import { ModeWatcher } from 'mode-watcher';
   import SEO from '$components/SEO.svelte';
-
-  // Styles
   import '../styles/app.css';
 
   interface Props {
@@ -25,10 +18,15 @@
   {/if}
 </svelte:head>
 
-<SEO {...page.data.metadata} url={page.url.href} />
+<SEO {...page.data.metadata ?? {}} />
 
 <ModeWatcher disableTransitions={false} />
 
-<main class="container mx-auto min-h-screen selection:bg-cyan-300 selection:text-cyan-900">
+<a href="#content" class="skip-link"> Skip to content </a>
+
+<main
+  id="content"
+  class="container mx-auto min-h-screen selection:bg-cyan-300 selection:text-cyan-900"
+>
   {@render children?.()}
 </main>

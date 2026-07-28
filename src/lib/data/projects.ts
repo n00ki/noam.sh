@@ -13,7 +13,7 @@ export type Project = {
   icon: string;
   role: string;
   link?: string;
-  type: string;
+  type: 'community' | 'dev' | 'music';
   tags?: string[];
 };
 

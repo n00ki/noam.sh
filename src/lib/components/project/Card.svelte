@@ -1,7 +1,6 @@
 <script lang="ts">
   import type { Project } from '$lib/data/projects';
 
-  // Icons
   import { SquareArrowOutUpRight } from '@lucide/svelte';
   import MusicalNote from '$lib/assets/icons/MusicalNote.svelte';
   import CodeBracket from '$lib/assets/icons/CodeBracket.svelte';
@@ -14,47 +13,54 @@
   let { project }: Props = $props();
 </script>
 
-<a href={project.link ?? '#projects'} target={project.link ? '_blank' : '_self'}>
-  <div
-    class="card group text-foreground ring-border z-10 rounded-md bg-transparent p-4 transition-all duration-300 ease-in-out md:h-40 {project.link
-      ? 'cursor-pointer'
-      : 'cursor-default'} hover:bg-accent hover:ring-1 hover:drop-shadow-lg"
-  >
-    <div class="flex items-center justify-between">
-      <div>
-        <span class="inline-flex items-center gap-2">
-          <h3
-            class="transitionall text-foreground group-hover:text-foreground lg:text-foreground/90 text-lg leading-7 font-bold tracking-wider duration-300 ease-in-out"
-          >
-            {project.title}
-          </h3>
-          {#if project.link}
-            <SquareArrowOutUpRight size="16" />
-          {/if}
-        </span>
-        <span class="flex items-center gap-2">
+{#snippet content()}
+  <div class="flex items-center justify-between">
+    <div>
+      <div class="inline-flex items-center gap-2">
+        <h3
+          class="text-lg leading-7 font-bold tracking-wider text-foreground lg:text-foreground/90"
+        >
+          {project.title}
+        </h3>
+        {#if project.link}
+          <SquareArrowOutUpRight aria-hidden="true" size="16" />
+        {/if}
+      </div>
+      <div class="flex items-center gap-2">
+        <span aria-hidden="true">
           {#if project.type === 'dev'}
             <CodeBracket />
-          {/if}
-          {#if project.type === 'music'}
+          {:else if project.type === 'music'}
             <MusicalNote />
-          {/if}
-          {#if project.type === 'community'}
+          {:else}
             <Users />
           {/if}
-          <h4 class="text-muted-foreground text-xs font-light tracking-widest uppercase">
-            {project.role}
-          </h4>
         </span>
-      </div>
-      <div class="p-0.5">
-        <img
-          src={project.icon}
-          alt="{project.title} icon"
-          class="size-6 rounded-lg opacity-0 transition-all duration-300 ease-in-out group-hover:opacity-90"
-        />
+        <p class="text-xs font-light tracking-widest text-muted-foreground uppercase">
+          {project.role}
+        </p>
       </div>
     </div>
-    <p class="py-2 text-xs font-extralight">{project.description}</p>
+    <img
+      src={project.icon}
+      alt=""
+      class="size-6 rounded-lg opacity-70 transition-opacity duration-300 ease-in-out group-hover:opacity-90"
+    />
   </div>
-</a>
+  <p class="py-2 text-xs font-extralight">{project.description}</p>
+{/snippet}
+
+{#if project.link}
+  <a
+    href={project.link}
+    target="_blank"
+    rel="noopener noreferrer"
+    class="card group z-10 block rounded-md border border-transparent bg-transparent p-4 text-foreground transition-all duration-300 ease-in-out hover:border-border hover:bg-accent hover:drop-shadow-lg focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none md:h-40"
+  >
+    {@render content()}
+  </a>
+{:else}
+  <article class="card z-10 rounded-md bg-transparent p-4 text-foreground md:h-40">
+    {@render content()}
+  </article>
+{/if}
