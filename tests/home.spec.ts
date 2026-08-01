@@ -12,6 +12,9 @@ test('renders the complete homepage', async ({ page, request }) => {
 
   await expect(page).toHaveTitle('Noam Shemesh');
   await expect(page.getByRole('heading', { level: 1, name: 'Noam Shemesh' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 2, name: 'Projects' })).toBeAttached();
+  await expect(page.getByRole('link', { name: /LaraStart/ })).toBeVisible();
+  await expect(page.getByText('SailKit')).toHaveCount(0);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://noam.sh/');
   await expect(page.locator('meta[property="og:url"]')).toHaveAttribute(
     'content',

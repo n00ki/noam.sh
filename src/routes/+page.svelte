@@ -90,15 +90,6 @@
       </a>
       <a
         rel="noopener noreferrer"
-        href="https://bsky.app/profile/noam.sh"
-        target="_blank"
-        aria-label="Noam on Bluesky"
-        class={socialLinkClass}
-      >
-        <span aria-hidden="true"><BlueskyLogo /></span>
-      </a>
-      <a
-        rel="noopener noreferrer"
         href="https://x.com/n00kis"
         target="_blank"
         aria-label="Noam on X"
@@ -114,6 +105,15 @@
         class={socialLinkClass}
       >
         <span aria-hidden="true"><GithubLogo /></span>
+      </a>
+      <a
+        rel="noopener noreferrer"
+        href="https://bsky.app/profile/noam.sh"
+        target="_blank"
+        aria-label="Noam on Bluesky"
+        class={socialLinkClass}
+      >
+        <span aria-hidden="true"><BlueskyLogo /></span>
       </a>
       <a
         rel="noopener noreferrer"

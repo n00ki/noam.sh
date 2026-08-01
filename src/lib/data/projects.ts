@@ -2,7 +2,7 @@ import haydeFavicon from '$lib/assets/favicons/hayde.png';
 import snippetryFavicon from '$lib/assets/favicons/snippetry.png';
 import skoFavicon from '$lib/assets/favicons/omakase.png';
 import bokerFavicon from '$lib/assets/favicons/boker.png';
-import sailkitFavicon from '$lib/assets/favicons/sailkit.png';
+import larastartFavicon from '$lib/assets/favicons/larastart.png';
 import daliasFavicon from '$lib/assets/favicons/dalias.png';
 import ninetyPercentFavicon from '$lib/assets/favicons/90.png';
 import theFilipinoFavicon from '$lib/assets/favicons/filipino.png';
@@ -39,14 +39,14 @@ export const projects: Project[] = [
     tags: ['sveltekit', 'tailwindcss', 'typescript', 'vercel']
   },
   {
-    title: 'SailKit',
+    title: 'LaraStart',
     description:
-      'an open-source toolkit for composing responsive email templates in SvelteKit applications. It provides a set of Svelte 5 primitives and utilities to help you create optimized and responsive production-ready emails.',
-    icon: sailkitFavicon,
+      'The ultimate mise en place for your next Laravel project: an opinionated Laravel, Svelte and Inertia foundation with a carefully curated toolset, clear conventions, and room to customize and extend.',
+    icon: larastartFavicon,
     role: 'Creator & Maintainer',
-    link: 'https://sailkit.xyz',
+    link: 'https://larastart.dev',
     type: 'dev',
-    tags: ['sveltekit', 'tailwindcss', 'open-source']
+    tags: ['laravel', 'svelte', 'inertia', 'tailwindcss']
   },
   {
     title: 'boker.app',
