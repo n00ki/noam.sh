@@ -2,6 +2,7 @@
   import { mode, setMode } from 'mode-watcher';
 
   const nextMode = $derived(mode.current === 'dark' ? 'light' : 'dark');
+  const tooltip = $derived(nextMode === 'light' ? 'Let there be light' : 'Let there be darkness');
   const toggle = () => setMode(nextMode);
 
   $effect(() => {
@@ -21,10 +22,10 @@
     <div
       id="theme-switcher-tooltip"
       role="tooltip"
-      class="pointer-events-none absolute right-full mr-3 flex translate-x-1 items-center gap-1.5 border border-foreground/25 bg-background/90 px-2 py-1 font-mono text-[10px] tracking-[0.15em] whitespace-nowrap uppercase opacity-0 backdrop-blur transition-all duration-200 ease-in-out group-hover:translate-x-0 group-hover:opacity-100 group-hover:delay-200 group-has-[:focus-visible]:translate-x-0 group-has-[:focus-visible]:opacity-100"
+      class="pointer-events-none absolute right-full mr-3 flex translate-x-1 items-center gap-1.5 rounded-xl border border-foreground/25 bg-background/90 px-2 py-1 font-mono text-[10px] tracking-[0.15em] whitespace-nowrap uppercase opacity-0 backdrop-blur transition-[opacity,transform] duration-200 ease-in-out group-hover:translate-x-0 group-hover:opacity-100 group-hover:delay-200 group-has-[:focus-visible]:translate-x-0 group-has-[:focus-visible]:opacity-100"
     >
-      switch to {nextMode} mode
-      <kbd class="border border-foreground/25 px-1 font-mono text-[9px]">T</kbd>
+      {tooltip}
+      <kbd class="rounded-[3px] bg-foreground/10 px-1.5 py-0.5 font-mono text-[9px]">T</kbd>
     </div>
 
     <button

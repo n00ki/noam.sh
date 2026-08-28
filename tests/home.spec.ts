@@ -22,10 +22,10 @@ test('renders the complete homepage', async ({ page, request }) => {
   );
   await expect(page.locator('meta[property="og:image"]')).toHaveAttribute(
     'content',
-    'https://res.cloudinary.com/nshemesh/image/upload/v1710746830/noamshemesh.com/meta_square.png'
+    'https://noam.sh/meta.png'
   );
   await expect(page.locator('meta[name="twitter:image"]')).toHaveAttribute(
     'content',
-    'https://res.cloudinary.com/nshemesh/image/upload/v1710746827/noamshemesh.com/meta_wide.png'
+    'https://noam.sh/meta.png'
   );
 });

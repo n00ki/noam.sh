@@ -81,13 +81,16 @@
   <div class="relative flex flex-1 flex-col justify-center sm:flex-row sm:items-center">
     <div
       aria-hidden="true"
-      class="pointer-events-none relative mx-auto w-[62vw] max-w-[19rem] sm:absolute sm:top-1/2 sm:right-0 sm:mx-0 sm:w-[22rem] sm:max-w-none sm:-translate-y-1/2 lg:w-[27rem]"
+      class="pointer-events-none relative mx-auto w-[62vw] max-w-[19rem] self-center sm:absolute sm:top-1/2 sm:right-0 sm:mx-0 sm:w-[22rem] sm:max-w-none sm:-translate-y-1/2 lg:w-[27rem]"
     >
       <img
         src={portrait}
         alt=""
+        width="864"
+        height="985"
         fetchpriority="high"
-        class="w-full [mask-image:linear-gradient(to_right,transparent,black_12%,black_88%,transparent),radial-gradient(140%_110%_at_50%_0%,black_55%,transparent_95%)] [mask-composite:intersect]"
+        decoding="async"
+        class="w-full [mask-image:linear-gradient(to_right,transparent,black_12%,black_88%,transparent),radial-gradient(140%_110%_at_50%_0%,black_55%,transparent_95%)] [mask-composite:intersect] object-center"
       />
     </div>
 

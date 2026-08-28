@@ -6,6 +6,7 @@ import larastartFavicon from '$lib/assets/favicons/larastart.png';
 import daliasFavicon from '$lib/assets/favicons/dalias.png';
 import ninetyPercentFavicon from '$lib/assets/favicons/90.png';
 import theFilipinoFavicon from '$lib/assets/favicons/filipino.png';
+import letTimeInFavicon from '$lib/assets/favicons/let-time-in.png';
 
 export type Project = {
   title: string;
@@ -29,9 +30,19 @@ export const projects: Project[] = [
     tags: ['sveltekit', 'tailwindcss', 'vercel']
   },
   {
+    title: 'let-time-in',
+    description:
+      'Give your div a birthday. Let time do the rest. We obsess over keeping interfaces fresh, but there’s beauty in things that gain character as they age.',
+    icon: letTimeInFavicon,
+    role: 'Creator & Maintainer',
+    link: 'https://let-time-in.dev',
+    type: 'dev',
+    tags: ['typescript', 'css', 'svelte', 'bun']
+  },
+  {
     title: 'SvelteKit Omakase',
     description:
-      'the ultimate mise en place for your next SvelteKit project! an opinionated starter kit carefully curated to get developers up and running building modern web applications with ease.',
+      'The ultimate mise en place for your next SvelteKit project! An opinionated starter kit carefully curated to get developers up and running building modern web applications with ease.',
     icon: skoFavicon,
     role: 'Creator & Maintainer',
     link: 'https://github.com/n00ki/sveltekit-omakase',
@@ -51,7 +62,7 @@ export const projects: Project[] = [
   {
     title: 'boker.app',
     description:
-      "a digital notebook for morning pages, a stream-of-consciousness writing practice developed by Julia Cameron (author of The Artist's Way). currently built in hebrew for my local community",
+      "A digital notebook for morning pages, a stream-of-consciousness writing practice developed by Julia Cameron (author of The Artist's Way). Currently built in Hebrew for my local community.",
     icon: bokerFavicon,
     role: 'Developer',
     link: 'https://boker.app',

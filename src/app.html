@@ -4,13 +4,17 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#eaebd7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e0f12" media="(prefers-color-scheme: dark)" />
 
-    <link rel="icon" href="%sveltekit.assets%/favicon.png" />
+    <link rel="icon" href="%sveltekit.assets%/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="64x64" href="%sveltekit.assets%/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="%sveltekit.assets%/apple-touch-icon.png" />
     <link
       rel="preload"
-      href="%sveltekit.assets%/fonts/SpaceGrotesk-VariableFont.ttf"
+      href="%sveltekit.assets%/fonts/SpaceGrotesk-VariableFont.woff2"
       as="font"
-      type="font/ttf"
+      type="font/woff2"
       crossorigin
     />
     <link
@@ -20,6 +24,25 @@
       type="font/woff2"
       crossorigin
     />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Noam Shemesh",
+        "url": "https://noam.sh",
+        "image": "https://noam.sh/apple-touch-icon.png",
+        "jobTitle": "Product Maker and Web Developer",
+        "sameAs": [
+          "https://github.com/n00ki",
+          "https://x.com/n00kis",
+          "https://bsky.app/profile/noam.sh",
+          "https://www.linkedin.com/in/noam-shemesh",
+          "https://www.instagram.com/noamshemesh/"
+        ],
+        "knowsAbout": ["Product development", "Web development", "Music production"]
+      }
+    </script>
 
     %sveltekit.head%
   </head>
