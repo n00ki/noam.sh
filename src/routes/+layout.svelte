@@ -3,6 +3,7 @@
   import { page } from '$app/state';
   import { ModeWatcher } from 'mode-watcher';
   import SEO from '$components/SEO.svelte';
+  import ColorBar from '$components/ColorBar.svelte';
   import '../styles/app.css';
 
   interface Props {
@@ -24,9 +25,10 @@
 
 <a href="#content" class="skip-link"> Skip to content </a>
 
-<main
-  id="content"
-  class="container mx-auto min-h-screen selection:bg-cyan-300 selection:text-cyan-900"
->
+<main id="content" class="mx-auto min-h-screen w-full max-w-[1100px] px-6 md:px-10">
   {@render children?.()}
 </main>
+
+<ColorBar />
+
+<div class="film-grain" aria-hidden="true"></div>

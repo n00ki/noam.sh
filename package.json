@@ -2,7 +2,7 @@
   "type": "module",
   "name": "noam.sh",
   "version": "3.0.0",
-  "packageManager": "pnpm@11.17.0",
+  "packageManager": "pnpm@11.20.0",
   "engines": {
     "node": "24.x"
   },

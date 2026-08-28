@@ -2,63 +2,96 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-@layer utilities {
-  @font-face {
-    font-family: 'Space Grotesk';
-    src: url('/fonts/SpaceGrotesk-VariableFont.ttf');
-    font-display: swap;
-  }
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('/fonts/SpaceGrotesk-VariableFont.ttf');
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Mono';
+  src: url('/fonts/SpaceMono-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Mono';
+  src: url('/fonts/SpaceMono-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
 }
 
 :root {
-  --background: 1 0 0;
-  --foreground: 0.2 0.03 255.09;
-  --muted: 0.95 0.02 237.57;
-  --muted-foreground: 0.55 0.02 243.4;
-  --popover: 1 0 0;
-  --popover-foreground: 0.2 0.03 255.09;
-  --card: 1 0 0;
-  --card-foreground: 0.2 0.03 255.09;
-  --border: 0.91 0.02 233.81;
-  --input: 0.91 0.02 233.81;
-  --primary: 0.33 0.02 248.44;
-  --primary-foreground: 0.98 0.01 233.09;
-  --secondary: 0.95 0.02 237.57;
-  --secondary-foreground: 0.33 0.02 248.44;
-  --accent: 0.95 0.02 237.57;
-  --accent-foreground: 0.33 0.02 248.44;
+  --background: 0.935 0.027 110;
+  --foreground: 0.23 0.03 265;
+  --muted: 0.885 0.027 110;
+  --muted-foreground: 0.47 0.022 262;
+  --popover: 0.95 0.023 110;
+  --popover-foreground: 0.23 0.03 265;
+  --card: 0.95 0.023 110;
+  --card-foreground: 0.23 0.03 265;
+  --border: 0.825 0.028 112;
+  --input: 0.825 0.028 112;
+  --primary: 0.23 0.03 265;
+  --primary-foreground: 0.95 0.023 110;
+  --secondary: 0.885 0.027 110;
+  --secondary-foreground: 0.23 0.03 265;
+  --accent: 0.9 0.03 110;
+  --accent-foreground: 0.23 0.03 265;
   --destructive: 0.65 0.18 29.23;
-  --destructive-foreground: 0.98 0.01 233.09;
-  --ring: 0.2 0.03 255.09;
-  --radius: 0.5rem;
+  --destructive-foreground: 0.95 0.023 110;
+  --ring: 0.63 0.19 35;
+  --radius: 0.125rem;
+
+  /* Accents */
+  --web: 0.54 0.095 195;
+  --sound: 0.56 0.195 5;
+  --community: 0.62 0.14 65;
+  --stripe-red: 0.58 0.21 30;
+  --stripe-olive: 0.63 0.1 110;
+
+  --grain-opacity: 0.35;
 }
+
 .dark {
-  --background: 0.2 0.03 255.09;
-  --foreground: 0.98 0.01 233.09;
-  --muted: 0.31 0.03 260.24;
-  --muted-foreground: 0.7 0.03 242.73;
-  --popover: 0.2 0.03 255.09;
-  --popover-foreground: 0.98 0.01 233.09;
-  --card: 0.2 0.03 255.09;
-  --card-foreground: 0.98 0.01 233.09;
-  --border: 0.31 0.03 260.24;
-  --input: 0.31 0.03 260.24;
-  --primary: 0.98 0.01 233.09;
-  --primary-foreground: 0.33 0.02 248.44;
-  --secondary: 0.31 0.03 260.24;
-  --secondary-foreground: 0.98 0.01 233.09;
-  --accent: 0.31 0.03 260.24;
-  --accent-foreground: 0.98 0.01 233.09;
+  --background: 0.17 0.006 270;
+  --foreground: 0.92 0.015 95;
+  --muted: 0.24 0.008 270;
+  --muted-foreground: 0.67 0.015 95;
+  --popover: 0.21 0.008 270;
+  --popover-foreground: 0.92 0.015 95;
+  --card: 0.21 0.008 270;
+  --card-foreground: 0.92 0.015 95;
+  --border: 0.3 0.01 270;
+  --input: 0.3 0.01 270;
+  --primary: 0.92 0.015 95;
+  --primary-foreground: 0.17 0.006 270;
+  --secondary: 0.23 0.008 270;
+  --secondary-foreground: 0.92 0.015 95;
+  --accent: 0.23 0.008 270;
+  --accent-foreground: 0.92 0.015 95;
   --destructive: 0.5 0.15 29.23;
-  --destructive-foreground: 0.98 0.01 233.09;
-  --ring: 0.84 0.04 233;
+  --destructive-foreground: 0.92 0.015 95;
+  --ring: 0.78 0.13 85;
+
+  --web: 0.73 0.11 185;
+  --sound: 0.7 0.185 5;
+  --community: 0.79 0.14 85;
+  --stripe-red: 0.64 0.21 30;
+  --stripe-olive: 0.7 0.1 110;
+
+  --grain-opacity: 0.5;
 }
 
 @theme inline {
   /* Fonts */
-  --font-primary: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
   --font-sans:
-    'Inter Variable', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    'Space Grotesk', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
     'Segoe UI Symbol', 'Noto Color Emoji';
 
   /* Colors */
@@ -81,6 +114,13 @@
   --color-destructive: oklch(var(--destructive));
   --color-destructive-foreground: oklch(var(--destructive-foreground));
   --color-ring: oklch(var(--ring));
+
+  /* Accents */
+  --color-web: oklch(var(--web));
+  --color-sound: oklch(var(--sound));
+  --color-community: oklch(var(--community));
+  --color-stripe-red: oklch(var(--stripe-red));
+  --color-stripe-olive: oklch(var(--stripe-olive));
 
   /* Border */
   --radius-xl: calc(var(--radius) + 4px);
@@ -112,23 +152,12 @@
   }
 }
 
-@utility container {
-  margin-inline: auto;
-  padding-inline: 2rem;
-}
-
 @utility skip-link {
   @apply fixed top-4 left-4 z-100 rounded-md bg-background px-4 py-2 text-sm font-medium text-foreground shadow-lg focus:ring-2 focus:ring-ring focus:outline-none;
   transform: translateY(-6rem);
 
   &:focus {
     transform: translateY(0);
-  }
-}
-
-@media (min-width: 1400px) {
-  .container {
-    max-width: 1400px;
   }
 }
 
@@ -142,7 +171,7 @@
   }
 
   :focus-visible {
-    outline-color: var(--color-primary);
+    outline-color: var(--color-ring);
   }
 
   * {
@@ -152,6 +181,30 @@
     @apply scroll-smooth;
   }
   body {
-    @apply min-h-dvh bg-background font-primary text-foreground antialiased;
+    @apply min-h-dvh bg-background font-sans text-foreground antialiased;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background: oklch(var(--sound));
+    color: oklch(var(--background));
+  }
+}
+
+@layer components {
+  /* Tiled SVG turbulence, multiplied on paper and screened on film. */
+  .film-grain {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0.5'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+    opacity: calc(var(--grain-opacity) * 0.28);
+    mix-blend-mode: multiply;
+  }
+
+  .dark .film-grain {
+    mix-blend-mode: screen;
+    opacity: calc(var(--grain-opacity) * 0.34);
   }
 }
