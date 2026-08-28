@@ -178,7 +178,7 @@
     @apply border-border;
   }
   html {
-    @apply scroll-smooth;
+    @apply scroll-smooth bg-background;
     scrollbar-color: oklch(var(--foreground) / 0.32) transparent;
     scrollbar-width: thin;
   }

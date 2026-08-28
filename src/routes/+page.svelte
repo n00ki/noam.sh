@@ -66,7 +66,7 @@
   oninview_enter={() => (showCompactHeader = false)}
   oninview_leave={() => (showCompactHeader = true)}
   aria-labelledby="intro-heading"
-  class="relative flex min-h-dvh flex-col"
+  class="relative flex min-h-svh flex-col"
 >
   <header class="z-20 flex items-center justify-between pt-6">
     <a
@@ -94,7 +94,7 @@
       />
     </div>
 
-    <div class="relative z-10 w-full pt-6 sm:pt-0">
+    <div class="relative z-10 w-full pt-4 sm:pt-0">
       <h1
         id="intro-heading"
         transition:fly={{ y: 15, delay: 75 }}
