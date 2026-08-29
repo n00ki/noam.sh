@@ -54,7 +54,7 @@
   --stripe-red: 0.58 0.21 30;
   --stripe-olive: 0.63 0.1 110;
 
-  --grain-opacity: 0.35;
+  --grain-opacity: 0.4;
   /* Native scrollbar tracks sit outside the grain layer; match its average tone. */
   --scrollbar-background: color-mix(in srgb, oklch(var(--background)) 97%, black);
 }
