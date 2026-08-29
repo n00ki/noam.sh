@@ -1,6 +1,5 @@
 <script lang="ts">
   import { dev } from '$app/environment';
-  import { page } from '$app/state';
   import { ModeWatcher } from 'mode-watcher';
   import SEO from '$components/SEO.svelte';
   import ColorBar from '$components/ColorBar.svelte';
@@ -19,7 +18,7 @@
   {/if}
 </svelte:head>
 
-<SEO {...page.data.metadata ?? {}} />
+<SEO />
 
 <ModeWatcher disableTransitions={false} />
 

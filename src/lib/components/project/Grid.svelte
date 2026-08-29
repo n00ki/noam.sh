@@ -8,10 +8,12 @@
 
   let { projects }: Props = $props();
 
-  const groups = $derived([
-    { label: 'Web & Product', items: projects.filter((p) => p.type === 'dev') },
-    { label: 'Misc', items: projects.filter((p) => p.type !== 'dev') }
-  ]);
+  const groups = $derived(
+    [
+      { label: 'Web & Product', items: projects.filter((p) => p.type === 'dev') },
+      { label: 'Misc', items: projects.filter((p) => p.type !== 'dev') }
+    ].filter(({ items }) => items.length > 0)
+  );
 </script>
 
 <section aria-labelledby="projects-heading">
