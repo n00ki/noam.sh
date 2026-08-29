@@ -19,7 +19,6 @@
     { label: 'x', href: 'https://x.com/n00kis' },
     { label: 'bluesky', href: 'https://bsky.app/profile/noam.sh' },
     { label: 'linkedin', href: 'https://www.linkedin.com/in/noam-shemesh' },
-    { label: 'instagram', href: 'https://www.instagram.com/noamshemesh/' },
     { label: 'blog', href: 'https://noams.blog' }
   ];
 
