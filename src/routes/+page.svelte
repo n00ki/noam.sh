@@ -32,8 +32,7 @@
   const proseLinkClass =
     'rounded-sm underline decoration-foreground/30 underline-offset-4 transition-colors duration-300 ease-in-out hover:decoration-foreground focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none';
 
-  const edgeFadeClass =
-    'edge-fade pointer-events-none fixed inset-x-0 z-40 h-[clamp(6rem,16svh,11rem)] transition-opacity duration-200 motion-reduce:transition-none print:hidden forced-colors:hidden';
+  const edgeFadeClass = 'absolute inset-x-0 h-[clamp(6rem,16svh,11rem)]';
 
   let showCompactHeader = $state(false);
   const showEdgeFade = $derived((scrollY.current ?? 0) > 0);
@@ -69,19 +68,17 @@
 <div
   aria-hidden="true"
   class={[
-    edgeFadeClass,
-    'top-0 bg-[linear-gradient(to_bottom,oklch(var(--background)/0.97),oklch(var(--background)/0))]',
+    'edge-fade pointer-events-none fixed inset-x-0 top-0 z-40 h-dvh transition-opacity duration-200 motion-reduce:transition-none print:hidden forced-colors:hidden',
     showEdgeFade ? 'opacity-100' : 'opacity-0'
   ]}
-></div>
-<div
-  aria-hidden="true"
-  class={[
-    edgeFadeClass,
-    'bottom-0 bg-[linear-gradient(to_top,oklch(var(--background)/0.97),oklch(var(--background)/0))]',
-    showEdgeFade ? 'opacity-100' : 'opacity-0'
-  ]}
-></div>
+>
+  <div
+    class="{edgeFadeClass} top-0 bg-[linear-gradient(to_bottom,oklch(var(--background)/0.97),oklch(var(--background)/0))]"
+  ></div>
+  <div
+    class="{edgeFadeClass} bottom-0 bg-[linear-gradient(to_top,oklch(var(--background)/0.97),oklch(var(--background)/0))]"
+  ></div>
+</div>
 
 <section
   use:inview={{ rootMargin: '-50%' }}
