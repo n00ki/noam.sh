@@ -55,6 +55,8 @@
   --stripe-olive: 0.63 0.1 110;
 
   --grain-opacity: 0.35;
+  /* Native scrollbar tracks sit outside the grain layer; match its average tone. */
+  --scrollbar-background: color-mix(in srgb, oklch(var(--background)) 97%, black);
 }
 
 .dark {
@@ -85,6 +87,7 @@
   --stripe-olive: 0.7 0.1 110;
 
   --grain-opacity: 0.5;
+  --scrollbar-background: color-mix(in srgb, oklch(var(--background)) 97%, white);
 }
 
 @theme inline {
@@ -179,7 +182,7 @@
   }
   html {
     @apply scroll-smooth bg-background;
-    scrollbar-color: oklch(var(--foreground) / 0.32) transparent;
+    scrollbar-color: oklch(var(--foreground) / 0.32) var(--scrollbar-background);
     scrollbar-width: thin;
   }
   body {
@@ -194,11 +197,12 @@
 
   html::-webkit-scrollbar {
     width: 10px;
+    background: var(--scrollbar-background);
   }
 
   html::-webkit-scrollbar-track,
   html::-webkit-scrollbar-corner {
-    background: transparent;
+    background: var(--scrollbar-background);
   }
 
   html::-webkit-scrollbar-thumb {

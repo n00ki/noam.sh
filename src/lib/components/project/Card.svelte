@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Project } from '$lib/data/projects';
 
-  import { ArrowUpRight } from '@lucide/svelte';
+  import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right';
 
   interface Props {
     project: Project;

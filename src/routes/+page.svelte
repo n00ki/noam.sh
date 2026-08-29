@@ -1,12 +1,13 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
+  import { scrollY } from 'svelte/reactivity/window';
   import { fade, fly } from 'svelte/transition';
   import { inview } from 'svelte-inview';
 
   import Marquee from '$components/Marquee.svelte';
   import Grid from '$components/project/Grid.svelte';
   import ThemeSwitcher from '$components/ThemeSwitcher.svelte';
-  import { ArrowUp } from '@lucide/svelte';
+  import ArrowUp from '@lucide/svelte/icons/arrow-up';
 
   import portrait from '$lib/assets/portrait.webp';
 
@@ -31,7 +32,11 @@
   const proseLinkClass =
     'rounded-sm underline decoration-foreground/30 underline-offset-4 transition-colors duration-300 ease-in-out hover:decoration-foreground focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none';
 
+  const edgeFadeClass =
+    'edge-fade pointer-events-none fixed inset-x-0 z-40 h-[clamp(6rem,16svh,11rem)] transition-opacity duration-200 motion-reduce:transition-none print:hidden forced-colors:hidden';
+
   let showCompactHeader = $state(false);
+  const showEdgeFade = $derived((scrollY.current ?? 0) > 0);
 </script>
 
 {#snippet jumpLink(href: string, label: string)}
@@ -61,6 +66,23 @@
   </header>
 {/if}
 
+<div
+  aria-hidden="true"
+  class={[
+    edgeFadeClass,
+    'top-0 bg-[linear-gradient(to_bottom,oklch(var(--background)/0.97),oklch(var(--background)/0))]',
+    showEdgeFade ? 'opacity-100' : 'opacity-0'
+  ]}
+></div>
+<div
+  aria-hidden="true"
+  class={[
+    edgeFadeClass,
+    'bottom-0 bg-[linear-gradient(to_top,oklch(var(--background)/0.97),oklch(var(--background)/0))]',
+    showEdgeFade ? 'opacity-100' : 'opacity-0'
+  ]}
+></div>
+
 <section
   use:inview={{ rootMargin: '-50%' }}
   oninview_enter={() => (showCompactHeader = false)}
@@ -68,7 +90,7 @@
   aria-labelledby="intro-heading"
   class="relative flex min-h-svh flex-col"
 >
-  <header class="z-20 flex items-center justify-between pt-6">
+  <header class="z-50 flex items-center justify-between pt-6">
     <a
       href={resolve('/')}
       class="rounded-sm font-mono text-[11px] font-bold tracking-[0.25em] uppercase focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
