@@ -1,5 +1,4 @@
 import haydeFavicon from '$lib/assets/favicons/hayde.png';
-import snippetryFavicon from '$lib/assets/favicons/snippetry.png';
 import skoFavicon from '$lib/assets/favicons/omakase.png';
 import bokerFavicon from '$lib/assets/favicons/boker.png';
 import larastartFavicon from '$lib/assets/favicons/larastart.png';
@@ -68,16 +67,6 @@ export const projects: Project[] = [
     link: 'https://boker.app',
     type: 'dev',
     tags: ['sveltekit', 'typescript', 'tailwindcss', 'vercel', 'railway']
-  },
-  {
-    title: 'Snippetry',
-    description:
-      'Snippetry is a fun little brain training game. level up your cognitive muscles by transforming famous quotes into code and share it with everyone.',
-    icon: snippetryFavicon,
-    role: 'Developer',
-    link: 'https://snippetry.com',
-    type: 'dev',
-    tags: ['sveltekit', 'tailwindcss', 'supabase', 'cloudinary', 'vercel']
   },
   {
     title: "DALIA'S Collective",
