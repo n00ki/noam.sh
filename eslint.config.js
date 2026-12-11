@@ -17,7 +17,10 @@ export default defineConfig([
   ...svelte.configs.prettier,
   {
     languageOptions: {
-      globals: { ...globals.browser, ...globals.node }
+      globals: { ...globals.browser, ...globals.node },
+      parserOptions: {
+        extraFileExtensions: ['.svelte']
+      }
     },
     rules: {
       'no-undef': 'off'
@@ -27,7 +30,7 @@ export default defineConfig([
     files: ['**/*.svelte', '**/*.svelte.{js,ts}'],
     languageOptions: {
       parserOptions: {
-        extraFileExtensions: ['.svelte'],
+        projectService: true,
         parser: ts.parser
       }
     },
