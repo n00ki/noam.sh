@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { dev } from '$app/environment';
+  import { dev } from '$app/env';
   import { ModeWatcher } from 'mode-watcher';
-  import SEO from '$components/SEO.svelte';
-  import ColorBar from '$components/ColorBar.svelte';
+  import SEO from '#components/SEO.svelte';
+  import ColorBar from '#components/ColorBar.svelte';
   import '../styles/app.css';
 
   interface Props {

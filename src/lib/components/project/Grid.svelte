@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { type Project } from '$lib/data/projects';
-  import Card from '$components/project/Card.svelte';
+  import { type Project } from '#lib/data/projects.ts';
+  import Card from '#components/project/Card.svelte';
 
   interface Props {
     projects: Project[];

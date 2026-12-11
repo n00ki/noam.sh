@@ -1,11 +1,11 @@
-import haydeFavicon from '$lib/assets/favicons/hayde.png';
-import skoFavicon from '$lib/assets/favicons/omakase.png';
-import bokerFavicon from '$lib/assets/favicons/boker.png';
-import larastartFavicon from '$lib/assets/favicons/larastart.png';
-import daliasFavicon from '$lib/assets/favicons/dalias.png';
-import ninetyPercentFavicon from '$lib/assets/favicons/90.png';
-import theFilipinoFavicon from '$lib/assets/favicons/filipino.png';
-import letTimeInFavicon from '$lib/assets/favicons/let-time-in.png';
+import haydeFavicon from '#lib/assets/favicons/hayde.png';
+import skoFavicon from '#lib/assets/favicons/omakase.png';
+import bokerFavicon from '#lib/assets/favicons/boker.png';
+import larastartFavicon from '#lib/assets/favicons/larastart.png';
+import daliasFavicon from '#lib/assets/favicons/dalias.png';
+import ninetyPercentFavicon from '#lib/assets/favicons/90.png';
+import theFilipinoFavicon from '#lib/assets/favicons/filipino.png';
+import letTimeInFavicon from '#lib/assets/favicons/let-time-in.png';
 
 export type Project = {
   title: string;

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Project } from '$lib/data/projects';
+  import type { Project } from '#lib/data/projects.ts';
 
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right';
 

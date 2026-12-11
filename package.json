@@ -2,6 +2,7 @@
   "type": "module",
   "name": "noam.sh",
   "version": "3.0.0",
+  "private": true,
   "packageManager": "pnpm@11.20.0",
   "engines": {
     "node": "24.x"
@@ -10,17 +11,19 @@
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
+    "prepare": "svelte-kit sync || echo ''",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
     "format": "prettier --write .",
     "lint": "prettier --check . && eslint .",
+    "fix": "prettier --write . && eslint . --fix",
     "test": "playwright test"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.65.2",
-    "@sveltejs/adapter-vercel": "^6.3.5",
-    "@sveltejs/kit": "^2.70.4",
+    "@sveltejs/adapter-vercel": "^7.0.5",
+    "@sveltejs/kit": "^3.5.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^24.19.5",
@@ -43,5 +46,9 @@
   "dependencies": {
     "@lucide/svelte": "^1.89.0",
     "mode-watcher": "^1.1.0"
+  },
+  "imports": {
+    "#lib/*": "./src/lib/*",
+    "#components/*": "./src/lib/components/*"
   }
 }

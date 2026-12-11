@@ -4,12 +4,12 @@
   import { fade, fly } from 'svelte/transition';
   import { inview } from 'svelte-inview';
 
-  import Marquee from '$components/Marquee.svelte';
-  import Grid from '$components/project/Grid.svelte';
-  import ThemeSwitcher from '$components/ThemeSwitcher.svelte';
+  import Marquee from '#components/Marquee.svelte';
+  import Grid from '#components/project/Grid.svelte';
+  import ThemeSwitcher from '#components/ThemeSwitcher.svelte';
   import ArrowUp from '@lucide/svelte/icons/arrow-up';
 
-  import portrait from '$lib/assets/portrait.webp';
+  import portrait from '#lib/assets/portrait.webp';
 
   let { data } = $props();
 
