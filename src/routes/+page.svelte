@@ -45,8 +45,9 @@
     <span
       aria-hidden="true"
       class="inline-block transition-transform duration-300 ease-in-out group-hover:translate-y-0.5"
-      >↓</span
     >
+      ↓
+    </span>
     {label}
   </a>
 {/snippet}
@@ -182,8 +183,10 @@
         href="https://www.waves.com"
         target="_blank"
         rel="noopener noreferrer"
-        class={proseLinkClass}>Waves Audio</a
-      >, building tools for the people who make music happen. The rest of the time I focus on
+        class={proseLinkClass}
+      >
+        Waves Audio
+      </a>, building tools for the people who make music happen. The rest of the time I focus on
       crafting web things for fellow artisans.
     </p>
     <p>
