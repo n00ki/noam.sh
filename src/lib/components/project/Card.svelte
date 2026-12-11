@@ -55,7 +55,7 @@
 
     <span
       aria-hidden="true"
-      class="absolute top-0 -left-4 h-full w-[2px] {tick} origin-top scale-y-0 transition-transform duration-300 ease-in-out group-focus-within:scale-y-100 group-hover:scale-y-100 md:-left-6"
+      class="absolute top-0 -left-4 h-full w-0.5 {tick} origin-top scale-y-0 transition-transform duration-300 ease-in-out group-focus-within:scale-y-100 group-hover:scale-y-100 md:-left-6"
     ></span>
   </svelte:element>
 </li>

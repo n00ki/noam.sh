@@ -72,12 +72,8 @@
     showEdgeFade ? 'opacity-100' : 'opacity-0'
   ]}
 >
-  <div
-    class="{edgeFadeClass} top-0 bg-[linear-gradient(to_bottom,oklch(var(--background)/0.97),oklch(var(--background)/0))]"
-  ></div>
-  <div
-    class="{edgeFadeClass} bottom-0 bg-[linear-gradient(to_top,oklch(var(--background)/0.97),oklch(var(--background)/0))]"
-  ></div>
+  <div class="{edgeFadeClass} top-0 bg-linear-to-b from-background/97 to-transparent"></div>
+  <div class="{edgeFadeClass} bottom-0 bg-linear-to-t from-background/97 to-transparent"></div>
 </div>
 
 <section
@@ -100,7 +96,7 @@
   <div class="relative flex flex-1 flex-col justify-center sm:flex-row sm:items-center">
     <div
       aria-hidden="true"
-      class="pointer-events-none relative mx-auto w-[62vw] max-w-[19rem] self-center sm:absolute sm:top-1/2 sm:right-0 sm:mx-0 sm:w-[22rem] sm:max-w-none sm:-translate-y-1/2 lg:w-[27rem]"
+      class="pointer-events-none relative mx-auto w-[62vw] max-w-76 self-center sm:absolute sm:top-1/2 sm:right-0 sm:mx-0 sm:w-88 sm:max-w-none sm:-translate-y-1/2 lg:w-108"
     >
       <img
         src={portrait}
@@ -109,7 +105,7 @@
         height="985"
         fetchpriority="high"
         decoding="async"
-        class="w-full [mask-image:linear-gradient(to_right,transparent,black_12%,black_88%,transparent),radial-gradient(140%_110%_at_50%_0%,black_55%,transparent_95%)] [mask-composite:intersect] object-center"
+        class="w-full mask-[linear-gradient(to_right,transparent,black_12%,black_88%,transparent),radial-gradient(140%_110%_at_50%_0%,black_55%,transparent_95%)] mask-intersect object-center"
       />
     </div>
 
